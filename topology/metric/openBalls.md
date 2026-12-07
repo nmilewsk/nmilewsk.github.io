@@ -2,7 +2,7 @@
 title: Open Balls/Sets
 layout: default
 parent: "Chapter 1: Metric Spaces"
-nav_order: 2
+nav_order: 5
 ---
 
 # <u>Open Balls/Sets</u>

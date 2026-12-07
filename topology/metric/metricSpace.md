@@ -2,7 +2,7 @@
 title: What is a Metric Space?
 layout: default
 parent: "Chapter 1: Metric Spaces"
-nav_order: 1
+nav_order: 4
 ---
 
 # <u>What is a Metric Space?</u>

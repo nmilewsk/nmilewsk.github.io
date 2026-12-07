@@ -1,8 +1,8 @@
 ---
 title: Continuous Functions
 layout: default
-parent: "Chapter 1: Metric Spaces"
-nav_order: 4
+parent: "Chapter 2: More About Open/Closed Sets"
+nav_order: 2
 ---
 
 # <u>Continuous Functions</u>
