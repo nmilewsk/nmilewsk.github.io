@@ -17,6 +17,6 @@ nav_order: 3
 - [Topology text](/topology/)
     - An Intro to Topology webbook currently in progress.
 - [Chess Bot](https://github.com/nmilewsk/chessBot)
-    - An in-progress chess bot.
+    - An in-progress chess bot using 64 bit unsigned integers and bitwise operations to entirely manage game state and predictive moves.
 - Private Tutoring
     - [Sample of tutoring content created](https://docs.google.com/presentation/d/1sMqVNU5FlwbCPzULyYQ4zKyjUKDYboSRHPhgtTH9-DY/edit?usp=sharing)
