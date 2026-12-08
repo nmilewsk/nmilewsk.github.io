@@ -194,6 +194,8 @@ When stating some property that characterizes elements of some set $A$, it might
 
 | Similarly, a set $U$ is a <u><strong>proper subset</strong></u> of $V$ if  $\\forall x \\in U$, $x \\in V$ AND $U \\neq V.$ We denote this mainly by $U \\subset V$, but $U \\subsetneq V$ is also used occasionally. |
 
+# Will continue to add set stuff (union, intersection, etc.), ordered pairs/functions/relations, cardinality/countable vs uncountable sets, then finish off with a discussion about choice since index sets for families of open sets is extremely common
+
 ## Exercises
 
 ### ADD EXERCISES BASED ON QUESTIONS BELOW LATER
