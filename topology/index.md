@@ -17,7 +17,7 @@ Since it is not readily apparent yet, here is the general skeletal structure of 
 
 - A quick introduction into algebra to discuss fields and to further discuss vector spaces.
 
-- Using vector spaces over $\\mathbb{R}^n$ and $\\mathbb{C}^n$, we quickly discuss inner product spaces and their inner products/dot products.
+- Using vector spaces over $\\mathbb{R}$ and $\\mathbb{C}$, we quickly discuss inner product spaces and their inner products/dot products.
 
 - Introduce metric spaces and show that inner product space => metric space. Also discuss metric subspaces, product metric, and more.
 
@@ -25,10 +25,20 @@ Since it is not readily apparent yet, here is the general skeletal structure of 
 
 - Finish off this chapter with discussions about how open/closed sets yield points with certain properties (limit points, closure, interior, boundary, etc.).
 
-- To start the next chapter, begin talking about standard metrics in $\\mathbb{R}^n$ (and $\\mathbb{C}^n$ I guess, but emphasis on $\\mathbb{R}^n$) to then invoke defining continuity and continuity over intervals to invoke the topological definition of continuity. This is heavily inspired by how I first learned it, and is the basis for why I wanted to write this textbook because it felt like such a strong way to learn continuity. I will VERY likely change the structure of these discussions though because I am afraid I will implicitly copy how I learned it in my first course, and I do not want to even accidentally use someone elses' work to heavily guide my own.
+- To start the next chapter, begin talking about standard metrics in $\\mathbb{R}$ (and $\\mathbb{C}$ I guess, but emphasis on $\\mathbb{R}$) to then invoke defining continuity and continuity over intervals to invoke the topological definition of continuity. This is heavily inspired by how I first learned it, and is the basis for why I wanted to write this textbook because it felt like such a strong way to learn continuity. I will VERY likely change the structure of these discussions though because I am afraid I will implicitly copy how I learned it in my first course, and I do not want to even accidentally use someone elses' work to heavily guide my own.
 
 - I will then discuss convergence by first discussing function convergence (both uniform and pointwise) before using that to build sequences and subsequences, and then finally discussing cauchy sequences and complete metric spaces.
 
-- Discuss boundedness and use completeness from before to show compactness.
+- Discuss boundedness and use completeness from before to show compactness. Also discuss compact subsets and subspace metric spaces.
+
+- Finish off metric spaces with discussions of connectedness and separations. Go over equivalent statements for metric spaces
+
+- Finally introduce the concept of a topology, discuss ordered sets and work to show that a metric space is a topology, and introduce the concept of metrizable
+
+- Discuss topology bases and other important topologies (product, discrete, indiscrete, etc.)
+
+- Go back over continuity, convergence, limit/interior/closure/boundary points, and other topics discussed before
+
+- Discuss quotient topology before moving onto the next chapter which covers separation axioms and normal spaces
 
 <img src="{{ site.baseurl }}/assets/images/hairyball.png" alt="more_homeo_fun" width="500">
